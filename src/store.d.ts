@@ -28,7 +28,7 @@ export interface Store<Template extends object, RobloxMetadata extends object = 
 			Cancel?: () => boolean;
 			Steal?: boolean;
 		},
-	): Profile<Template, RobloxMetadata>;
+	): Profile<Template, RobloxMetadata> | undefined;
 
 	/**
 	 * Sends a message to a profile regardless of whether a server has started a session for it.
